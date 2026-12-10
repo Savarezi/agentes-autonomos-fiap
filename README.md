@@ -53,7 +53,7 @@ agentes-autonomos-fiap/
 
 ## Autora
 
-**Patrícia Oliveira** — estudante de Análise e Desenvolvimento de Sistemas, em transição de carreira para tecnologia, com interesse em inteligência artificial, automações e desenvolvimento de software.
+**Patrícia Oliveira** — estudante de Análise e Desenvolvimento de Sistemas, com interesse em inteligência artificial, automações e desenvolvimento de software.
 
 - GitHub: [@Savarezi](https://github.com/Savarezi)
 - LinkedIn: [linkedin.com/in/savarezi](https://www.linkedin.com/in/savarezi)
