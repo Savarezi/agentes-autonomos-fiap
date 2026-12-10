@@ -1,2 +1,59 @@
-# agentes-autonomos-fiap
-Estudos e práticas do curso Agentes Autônomos (Agentic AI) da FIAP — LangGraph, Pydantic AI, CrewAI e Agents SDK
+# Agentes Autônomos (Agentic AI) — FIAP
+
+Repositório de estudos e práticas do curso **Agentes Autônomos (Agentic AI)** da FIAP, organizado por **Patrícia Oliveira**.
+
+Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progresso em cada módulo, como parte da minha transição de carreira para a área de tecnologia, com foco em inteligência artificial e desenvolvimento de software.
+
+## Progresso do curso
+
+| Módulo | Tema | Status |
+|---|---|---|
+| 1 | Introdução aos Agentes Autônomos | ✅ Concluído |
+| 2 | Criando agentes com o LangGraph | ✅ Concluído |
+| 3 | Criando agentes com o Pydantic AI | ✅ Concluído |
+| 4 | Criando agentes com o CrewAI | ⏳ Pendente |
+| 5 | Criando agentes com o Agents SDK | ⏳ Pendente |
+| 6 | Projeto final | ⏳ Pendente |
+
+## Notebooks
+
+| Notebook | Conteúdo |
+|---|---|
+| [`01-modelos-de-linguagem.ipynb`](notebooks/01-modelos-de-linguagem.ipynb) | Modelos de linguagem e fundamentos para agentes |
+| [`02-langgraph-basic-workflow.ipynb`](notebooks/02-langgraph-basic-workflow.ipynb) | Workflow básico de agente com LangGraph |
+| [`03-pydantic.ipynb`](notebooks/03-pydantic.ipynb) | Agentes com Pydantic AI |
+| [`04-toolsets-e-injecao-de-dependencias.ipynb`](notebooks/04-toolsets-e-injecao-de-dependencias.ipynb) | Toolsets e injeção de dependências em agentes |
+
+## Tecnologias
+
+- Python
+- LangGraph
+- Pydantic AI
+- Google Colab / Jupyter Notebook
+
+## Como executar
+
+Os notebooks foram desenvolvidos no Google Colab. Para executá-los:
+
+1. Abra o notebook desejado na pasta [`notebooks/`](notebooks/).
+2. Clique em **Open in Colab** (ou faça upload do arquivo no [Google Colab](https://colab.research.google.com/)).
+3. Execute as células em ordem. As dependências são instaladas nas primeiras células de cada notebook.
+
+> Chaves de API, quando necessárias, devem ser configuradas como variáveis de ambiente ou segredos do Colab — nunca gravadas no código.
+
+## Estrutura do repositório
+
+```text
+agentes-autonomos-fiap/
+├── README.md
+├── docs/        # Referências dos capítulos estudados
+├── notebooks/   # Notebooks práticos de cada módulo
+└── src/         # Código dos próximos módulos e do projeto final
+```
+
+## Autora
+
+**Patrícia Oliveira** — estudante de Análise e Desenvolvimento de Sistemas, em transição de carreira para tecnologia, com interesse em inteligência artificial, automações e desenvolvimento de software.
+
+- GitHub: [@Savarezi](https://github.com/Savarezi)
+- LinkedIn: [linkedin.com/in/savarezi](https://www.linkedin.com/in/savarezi)
