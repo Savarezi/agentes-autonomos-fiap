@@ -2,7 +2,7 @@
 
 Repositório de estudos e práticas do curso **Agentes Autônomos (Agentic AI)** da FIAP, organizado por **Patrícia Oliveira**.
 
-Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progresso em cada módulo, como parte da minha transição de carreira para a área de tecnologia, com foco em inteligência artificial e desenvolvimento de software.
+Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progresso em cada módulo, , com foco em inteligência artificial e desenvolvimento de software.
 
 ## Progresso do curso
 
