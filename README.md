@@ -11,7 +11,7 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | 1 | Introdução aos Agentes Autônomos | ✅ Concluído |
 | 2 | Criando agentes com o LangGraph | ✅ Concluído |
 | 3 | Criando agentes com o Pydantic AI | ✅ Concluído |
-| 4 | Criando agentes com o CrewAI | ⏳ Pendente |
+| 4 | Criando agentes com o CrewAI | ✅ Concluído |
 | 5 | Criando agentes com o Agents SDK | ⏳ Pendente |
 | 6 | Projeto final | ⏳ Pendente |
 
