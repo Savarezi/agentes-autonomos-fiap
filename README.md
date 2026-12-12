@@ -25,6 +25,9 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | [`04-toolsets-e-injecao-de-dependencias.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/04-toolsets-e-injecao-de-dependencias.ipynb) | Toolsets e injeção de dependências em agentes |
 | [`05-agente-medico-completo.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/05-agente-medico-completo.ipynb) | Agente médico completo |
 | [`06-testes-agentes-testmodel.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/06-testes-agentes-testmodel.ipynb) | Testes de agentes com TestModel |
+| [`01-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/01-crewai.ipynb) | Criando agentes com CrewAI |
+| [`02-delegacao-comunicacao-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/02-delegacao-comunicacao-crewai.ipynb) | Delegação e comunicação entre agentes no CrewAI |
+| [`03-fallback-replanejamento-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/03-fallback-replanejamento-crewai.ipynb) | Fallback e replanejamento no CrewAI |
 
 
 ## Documentação do curso
