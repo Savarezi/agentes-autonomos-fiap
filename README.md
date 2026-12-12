@@ -2,7 +2,7 @@
 
 Repositório de estudos e práticas do curso **Agentes Autônomos (Agentic AI)** da FIAP, organizado por **Patrícia Oliveira**.
 
-Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progresso em cada módulo, , com foco em inteligência artificial e desenvolvimento de software.
+Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progresso em cada módulo, como parte da minha transição de carreira para a área de tecnologia, com foco em inteligência artificial e desenvolvimento de software.
 
 ## Progresso do curso
 
@@ -23,6 +23,8 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | [`02-langgraph-basic-workflow.ipynb`](notebooks/02-langgraph-basic-workflow.ipynb) | Workflow básico de agente com LangGraph |
 | [`03-pydantic.ipynb`](notebooks/03-pydantic.ipynb) | Agentes com Pydantic AI |
 | [`04-toolsets-e-injecao-de-dependencias.ipynb`](notebooks/04-toolsets-e-injecao-de-dependencias.ipynb) | Toolsets e injeção de dependências em agentes |
+| [`05-agente-medico-completo.ipynb`](notebooks/05-agente-medico-completo.ipynb) | Agente médico completo |
+| [`06-testes-agentes-testmodel.ipynb`](notebooks/06-testes-agentes-testmodel.ipynb) | Testes de agentes com TestModel |
 
 
 ## Documentação do curso
