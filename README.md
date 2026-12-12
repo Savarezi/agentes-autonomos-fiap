@@ -19,12 +19,12 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 
 | Notebook | Conteúdo |
 |---|---|
-| [`01-modelos-de-linguagem.ipynb`](notebooks/01-modelos-de-linguagem.ipynb) | Modelos de linguagem e fundamentos para agentes |
-| [`02-langgraph-basic-workflow.ipynb`](notebooks/02-langgraph-basic-workflow.ipynb) | Workflow básico de agente com LangGraph |
-| [`03-pydantic.ipynb`](notebooks/03-pydantic.ipynb) | Agentes com Pydantic AI |
-| [`04-toolsets-e-injecao-de-dependencias.ipynb`](notebooks/04-toolsets-e-injecao-de-dependencias.ipynb) | Toolsets e injeção de dependências em agentes |
-| [`05-agente-medico-completo.ipynb`](notebooks/05-agente-medico-completo.ipynb) | Agente médico completo |
-| [`06-testes-agentes-testmodel.ipynb`](notebooks/06-testes-agentes-testmodel.ipynb) | Testes de agentes com TestModel |
+| [`01-modelos-de-linguagem.ipynb`](notebooks/tema-01-introducao-aos-agentes-autonomos/01-modelos-de-linguagem.ipynb) | Modelos de linguagem e fundamentos para agentes |
+| [`02-langgraph-basic-workflow.ipynb`](notebooks/tema-02-criando-agentes-com-langgraph/02-langgraph-basic-workflow.ipynb) | Workflow básico de agente com LangGraph |
+| [`03-pydantic.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/03-pydantic.ipynb) | Agentes com Pydantic AI |
+| [`04-toolsets-e-injecao-de-dependencias.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/04-toolsets-e-injecao-de-dependencias.ipynb) | Toolsets e injeção de dependências em agentes |
+| [`05-agente-medico-completo.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/05-agente-medico-completo.ipynb) | Agente médico completo |
+| [`06-testes-agentes-testmodel.ipynb`](notebooks/tema-03-criando-agentes-com-pydantic-ai/06-testes-agentes-testmodel.ipynb) | Testes de agentes com TestModel |
 
 
 ## Documentação do curso
@@ -54,7 +54,7 @@ Os notebooks foram desenvolvidos no Google Colab. Para executá-los:
 agentes-autonomos-fiap/
 ├── README.md
 ├── docs/        # Referências dos capítulos estudados
-├── notebooks/   # Notebooks práticos de cada módulo
+├── notebooks/   # Notebooks organizados por tema (tema-01 a tema-06)
 └── src/         # Código dos próximos módulos e do projeto final
 ```
 
