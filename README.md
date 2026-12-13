@@ -13,7 +13,7 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | 3 | Criando agentes com o Pydantic AI | ✅ Concluído |
 | 4 | Criando agentes com o CrewAI | ✅ Concluído |
 | 5 | Criando agentes com o Agents SDK | ✅ Concluído |
-| 6 | [Projeto final — Agente de voz e texto no Telegram com n8n](projeto-final/) | ⏳ Pendente |
+| 6 | [Projeto final — Agente de voz e texto no Telegram com n8n](projeto-final/) | 🚀 Projeto final |
 
 ## Notebooks
 
