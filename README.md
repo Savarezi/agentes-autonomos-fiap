@@ -37,7 +37,7 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 
 ## Documentação do curso
 
-Mantenho um [documento](https://docs.google.com/document/d/1PDtqzkBK6JQlogHDfPfmQ38tZOTXs0LsIklvo45_ft8/edit?usp=sharing) com os principais assuntos abordados no curso, organizado por módulo para consulta e revisão.
+Mantenho uma [documentação no Notion](https://app.notion.com/p/4357e4dfc6f1813d9e5fe4610f3293d3) com os principais assuntos abordados no curso, organizada por aula para consulta e revisão.
 
 ## Tecnologias
 
