@@ -12,7 +12,7 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | 2 | Criando agentes com o LangGraph | ✅ Concluído |
 | 3 | Criando agentes com o Pydantic AI | ✅ Concluído |
 | 4 | Criando agentes com o CrewAI | ✅ Concluído |
-| 5 | Criando agentes com o Agents SDK | ⏳ Pendente |
+| 5 | Criando agentes com o Agents SDK | ✅ Concluído |
 | 6 | Projeto final | ⏳ Pendente |
 
 ## Notebooks
@@ -28,6 +28,11 @@ Aqui ficam os notebooks desenvolvidos ao longo do curso e o registro do progress
 | [`01-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/01-crewai.ipynb) | Criando agentes com CrewAI |
 | [`02-delegacao-comunicacao-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/02-delegacao-comunicacao-crewai.ipynb) | Delegação e comunicação entre agentes no CrewAI |
 | [`03-fallback-replanejamento-crewai.ipynb`](notebooks/tema-04-criando-agentes-com-crewai/03-fallback-replanejamento-crewai.ipynb) | Fallback e replanejamento no CrewAI |
+| [`01-agents-sdk.ipynb`](notebooks/tema-05-criando-agentes-com-agents-sdk/01-agents-sdk.ipynb) | Criando agentes com o Agents SDK |
+| [`02-uso-de-tools-agents-sdk.ipynb`](notebooks/tema-05-criando-agentes-com-agents-sdk/02-uso-de-tools-agents-sdk.ipynb) | Uso de tools no Agents SDK |
+| [`03-guardrails-agents-sdk.ipynb`](notebooks/tema-05-criando-agentes-com-agents-sdk/03-guardrails-agents-sdk.ipynb) | Guardrails no Agents SDK |
+| [`04-memoria-agents-sdk.ipynb`](notebooks/tema-05-criando-agentes-com-agents-sdk/04-memoria-agents-sdk.ipynb) | Memória e sessões no Agents SDK |
+| [`05-projeto-integrado-agents-sdk.ipynb`](notebooks/tema-05-criando-agentes-com-agents-sdk/05-projeto-integrado-agents-sdk.ipynb) | Projeto integrado com o Agents SDK |
 
 
 ## Documentação do curso
